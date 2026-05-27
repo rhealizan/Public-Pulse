@@ -1,0 +1,326 @@
+/* ============================================
+   REPORTS PAGE - MAIN LAYOUT
+   ============================================ */
+
+.main {
+  width: 100%;
+}
+
+.reports-body {
+  display: flex;
+  height: 100vh;
+  padding: 24px;
+  flex-direction: column;
+  gap: 16px;
+  background: linear-gradient(135deg, #f5f5f0 0%, #ebe8e0 100%);
+  overflow: hidden;
+}
+
+/* ============================================
+   REPORTS PAGE - HEADER
+   ============================================ */
+
+.reports-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 4px;
+  flex-shrink: 0;
+}
+
+.reports-title {
+  font-size: 26px !important;
+  font-weight: 700 !important;
+  color: #2c2c2c !important;
+  letter-spacing: 0.5px;
+}
+
+.reports-subtitle {
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  color: #6d6d6d !important;
+  letter-spacing: 0.3px;
+}
+
+.reports-search-container {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.reports-search {
+  width: 300px;
+  background: white;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.reports-search .MuiOutlinedInput-root {
+  border-radius: 8px;
+  height: 40px;
+}
+
+.reports-search .MuiInputBase-input {
+  font-size: 14px;
+  padding: 10px 14px;
+}
+
+/* ============================================
+   REPORTS PAGE - CARDS
+   ============================================ */
+
+.reports-card-container {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  overflow-y: auto;
+  overflow-x: hidden;
+  flex: 1;
+  align-content: flex-start;
+  padding: 8px;
+}
+
+.reports-card-container .MuiButton-root {
+  padding: 0;
+  min-width: auto;
+  text-transform: none;
+}
+
+.reports-card {
+  display: flex;
+  flex-direction: column;
+  width: 170px;
+  min-width: 170px;
+  max-width: 170px;
+  min-height: 220px;
+  border-radius: 10px !important;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15) !important;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  background: #f5f5f5 !important;
+}
+
+.reports-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2) !important;
+}
+
+.reports-card-header {
+  background: linear-gradient(135deg, #8b4513 0%, #5c2e0f 100%);
+  padding: 28px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  position: relative;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.reports-card-header::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(
+    135deg,
+    transparent 50%,
+    rgba(165, 108, 75, 0.6) 50%
+  );
+  border-top-right-radius: 10px;
+}
+
+.reports-card-icon {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  z-index: 1;
+}
+
+.icon-bullet {
+  width: 6px;
+  height: 6px;
+  background: white;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.icon-line {
+  height: 2px;
+  background: white;
+  border-radius: 2px;
+  flex: 1;
+  max-width: 70px;
+}
+
+.reports-card-content {
+  text-align: center;
+  flex: 1;
+  overflow: hidden;
+  background: white;
+  padding: 16px 12px !important;
+}
+
+.reports-card-content .MuiCardContent-root {
+  padding: 0 !important;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.reports-card-title {
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  margin-bottom: 8px !important;
+  color: #2c2c2c !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  line-height: 1.3 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.reports-card-date {
+  font-size: 11px !important;
+  color: #555 !important;
+  line-height: 1.5 !important;
+}
+
+.reports-empty-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px;
+}
+
+.reports-animation-wrapper {
+  width: 280px;
+  max-width: 90%;
+}
+
+.reports-message {
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  text-align: center;
+  margin-top: 0 !important;
+  color: #8b4d42 !important;
+  line-height: 1.25 !important;
+}
+
+.reports-message-error {
+  color: #8b4d42 !important;
+}
+
+.reports-message-muted {
+  color: #8b4d42 !important;
+}
+
+/* ============================================
+   REPORTS DIALOG
+   ============================================ */
+
+.reports-dialog-paper {
+  border-radius: 12px !important;
+  overflow: hidden;
+}
+
+.reports-dialog-title {
+  padding: 16px 20px 12px !important;
+  background: linear-gradient(135deg, #8b4d42 0%, #a05a4d 100%);
+  position: relative;
+}
+
+.reports-dialog-heading {
+  color: white !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+}
+
+.reports-dialog-subtitle {
+  margin-top: 8px !important;
+  color: rgba(255, 255, 255, 0.92) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  text-align: center;
+}
+
+.reports-dialog-close {
+  color: white !important;
+  position: absolute !important;
+  top: 10px;
+  right: 12px;
+}
+
+.reports-dialog-content {
+  padding: 16px !important;
+}
+
+.reports-dialog-content .MuiTableHead-root .MuiTableCell-root {
+  background: #f2f2f2;
+  font-size: 12px !important;
+  font-weight: 700;
+  border-bottom: 1px solid #e0e0e0 !important;
+}
+
+.reports-dialog-content .MuiTableBody-root .MuiTableCell-root {
+  font-size: 12px !important;
+}
+
+.reports-dialog-actions {
+  padding: 12px 20px 16px !important;
+}
+
+.reports-export-button {
+  text-transform: none !important;
+  border-radius: 8px !important;
+  background-color: #8b4d42 !important;
+}
+
+.reports-export-button:hover {
+  background-color: #723b31 !important;
+}
+
+@media (max-width: 768px) {
+  .reports-body {
+    padding: 16px;
+    height: calc(100vh - 8px);
+  }
+
+  .reports-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .reports-search-container {
+    justify-content: stretch;
+  }
+
+  .reports-search {
+    width: 100%;
+  }
+
+  .reports-card-container {
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .reports-card {
+    width: 100%;
+    max-width: 280px;
+  }
+}
